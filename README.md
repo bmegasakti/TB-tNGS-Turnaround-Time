@@ -8,10 +8,10 @@ data/
     TAT_tNGS_pDST.csv
 
 scripts/
-    Workflow_Boxplot_ThreePanels.R
+    2026-07-15_TAT_tNGS_vs_pDST_boxplot.R
 
 figures/
-    Workflow_Boxplot_ThreePanels.png
+    2026-07-15_TAT_tNGS_vs_pDST_boxplot.png
 
 ## Requirements
 
